@@ -1,0 +1,1 @@
+To begin with my journey for WEB Development i have started the project based learning model. I have worked on this basic Pomodoro timer project to test out my JS logic and enchance web functionalities one at a time.
